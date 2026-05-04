@@ -1,20 +1,4 @@
-"""
-main.py - Beginner Image Processing with OpenCV
-================================================
-Steps covered:
-  1. Load an image
-  2. Convert to Grayscale
-  3. Apply Gaussian Blur
-  4. Canny Edge Detection
 
-All 4 results are shown in ONE window side by side.
-They are also saved as image files in the output/ folder.
-
-How to run:
-    python main.py
-
-Close the window by pressing any key OR clicking the X button.
-"""
 
 import cv2
 import numpy as np

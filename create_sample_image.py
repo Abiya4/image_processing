@@ -1,12 +1,4 @@
-"""
-create_sample_image.py
-----------------------
-This script creates a simple sample image so you don't need to provide your own.
-It draws some shapes on a white background and saves it as 'sample.jpg'.
 
-Run this ONCE before running main.py:
-    python create_sample_image.py
-"""
 
 import numpy as np
 import cv2
